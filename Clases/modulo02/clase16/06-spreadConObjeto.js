@@ -61,6 +61,14 @@ let copiaFinal2 = {
     direccion: { ...usuarioFinal.direccion }
 }
 
+//Esto no es del  profesor, Yo lo agrege(Marcos)
+copiaFinal2.direccion.ciudad = "Puerto Rico"
+
+console.log(copiaFinal2)
+
 // Opcion 2, clon estructurado, y es la mas moderna
 let copiaFinal3 = structuredClone(usuarioFinal)
 // Hace una copia profunda REAL
+
+//Esto tambien lo agrege yo(Marcos)
+console.log(copiaFinal3)

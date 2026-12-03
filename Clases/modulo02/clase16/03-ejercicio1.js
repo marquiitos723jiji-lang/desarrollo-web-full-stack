@@ -7,7 +7,6 @@ let cliente = {
     nombre: "Carlos",
     apellido: "Gimenez",
     edad: 41,
-    localidad: "Ensenada"
 }
 
 let { localidad: ubicacion = "Desconocida" } = cliente

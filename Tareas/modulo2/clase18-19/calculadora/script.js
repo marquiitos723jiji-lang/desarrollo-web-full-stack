@@ -24,15 +24,23 @@ let primerNumero = null
 let segundoNumero = null
 
 let resultado = null
+
 // Botones numericos
 
 boton1.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "1"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "1"
+        } else {
+            segundoNumero = "1"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "1"
         primerNumero = "1"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "1"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -50,12 +58,19 @@ boton1.addEventListener("click", function () {
 })
 
 boton2.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "2"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "2"
+        } else {
+            segundoNumero = "2"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "2"
         primerNumero = "2"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "2"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -73,12 +88,19 @@ boton2.addEventListener("click", function () {
 })
 
 boton3.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "3"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "3"
+        } else {
+            segundoNumero = "3"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "3"
         primerNumero = "3"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "3"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -96,12 +118,19 @@ boton3.addEventListener("click", function () {
 })
 
 boton4.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "4"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "4"
+        } else {
+            segundoNumero = "4"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "4"
         primerNumero = "4"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "4"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -119,12 +148,19 @@ boton4.addEventListener("click", function () {
 })
 
 boton5.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "5"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "5"
+        } else {
+            segundoNumero = "5"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "5"
         primerNumero = "5"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "5"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -142,12 +178,19 @@ boton5.addEventListener("click", function () {
 })
 
 boton6.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "6"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "6"
+        } else {
+            segundoNumero = "6"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "6"
         primerNumero = "6"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "6"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -165,12 +208,19 @@ boton6.addEventListener("click", function () {
 })
 
 boton7.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "7"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "7"
+        } else {
+            segundoNumero = "7"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "7"
         primerNumero = "7"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else if (operacion != null) {
         pantalla.textContent += "7"
         if (segundoNumero != null && segundoNumero != 0) {
@@ -188,12 +238,19 @@ boton7.addEventListener("click", function () {
 })
 
 boton8.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "8"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "8"
+        } else {
+            segundoNumero = "8"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "8"
         primerNumero = "8"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else
         if (operacion != null) {
             pantalla.textContent += "8"
@@ -212,12 +269,19 @@ boton8.addEventListener("click", function () {
 })
 
 boton9.addEventListener("click", function () {
-    if (resultado != null) {
+    if (resultado == primerNumero && operacion != null){
+        pantalla.textContent += "9"
+        if (segundoNumero != null && segundoNumero != 0) {
+            segundoNumero += "9"
+        } else {
+            segundoNumero = "9"
+        }
+    } else if (resultado != null) {
         pantalla.textContent = "9"
         primerNumero = "9"
         segundoNumero = null
         operacion = null
-        resultado = null
+        resultado = null  
     } else
         if (operacion != null) {
             pantalla.textContent += "9"
@@ -245,7 +309,6 @@ boton0.addEventListener("click", function () {
             pantalla.textContent += "0"
         }
     }
-
 })
 
 // Botones de operaciones
@@ -258,49 +321,82 @@ botonC.addEventListener("click", function () {
 })
 
 botonMas.addEventListener("click", function () {
-    if (primerNumero != null && primerNumero != 0) {
+    if (resultado != null){
+        primerNumero = resultado
+        operacion = "+"
+        segundoNumero = null
+        if (segundoNumero != null){
+            pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
+        } else {
+            pantalla.textContent = primerNumero + " " + operacion + " "
+        }
+    } else if (primerNumero != null && primerNumero != 0) {
         operacion = "+"
         if (segundoNumero != null) {
             pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
         } else {
             pantalla.textContent = primerNumero + " " + operacion + " "
         }
-    }
+    } 
 })
 
 botonMenos.addEventListener("click", function () {
-    if (primerNumero != null && primerNumero != 0) {
+    if (resultado != null){
+        primerNumero = resultado
+        operacion = "-"
+        segundoNumero = null
+        if (segundoNumero != null){
+            pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
+        } else {
+            pantalla.textContent = primerNumero + " " + operacion + " "
+        }
+    } else if (primerNumero != null && primerNumero != 0) {
         operacion = "-"
         if (segundoNumero != null) {
             pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
         } else {
             pantalla.textContent = primerNumero + " " + operacion + " "
         }
-
     }
 })
 
 botonMultiplicar.addEventListener("click", function () {
-    if (primerNumero != null && primerNumero != 0) {
+    if (resultado != null){
+        primerNumero = resultado
+        operacion = "*"
+        segundoNumero = null
+        if (segundoNumero != null){
+            pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
+        } else {
+            pantalla.textContent = primerNumero + " " + operacion + " "
+        }
+    } else if (primerNumero != null && primerNumero != 0) {
         operacion = "*"
         if (segundoNumero != null) {
             pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
         } else {
             pantalla.textContent = primerNumero + " " + operacion + " "
         }
-
     }
 })
 
 botonDividir.addEventListener("click", function () {
-    if (primerNumero != null && primerNumero != 0) {
+    if (resultado != null){
+        primerNumero = resultado
+        operacion = "/"
+        segundoNumero = null
+        if (segundoNumero != null){
+            pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
+        } else {
+            pantalla.textContent = primerNumero + " " + operacion + " "
+        }
+    } else if (primerNumero != null && primerNumero != 0) {
         operacion = "/"
         if (segundoNumero != null) {
             pantalla.textContent = primerNumero + " " + operacion + " " + segundoNumero
         } else {
             pantalla.textContent = primerNumero + " " + operacion + " "
         }
-
     }
 })
 
@@ -310,11 +406,16 @@ botonIgual.addEventListener("click", function () {
     console.log(operacion != null)
     console.log(segundoNumero != 0)
     console.log(segundoNumero != null)
-    if (primerNumero != 0 && primerNumero != null && operacion != null && segundoNumero != 0 && segundoNumero != null) {
+    
+    if (primerNumero != 0
+         && primerNumero != null
+          && operacion != null
+           && segundoNumero != 0
+            && segundoNumero != null) {
         switch (operacion) {
-            case ("+"):
+            case ("+"):   
                 resultado = +primerNumero + +segundoNumero
-                pantalla.textContent = resultado
+                pantalla.textContent = resultado  
                 break;
             case ("-"):
                 resultado = +primerNumero - +segundoNumero
@@ -335,16 +436,3 @@ botonIgual.addEventListener("click", function () {
     }
 })
 
-botonIgual.addEventListener("click", function () {
-    if (resultado != null && resultado != 0) {
-        resultado = primerNumero
-    } else if (resultado != null) {
-        pantalla.textContent += "2"
-    }if (resultado != null && segundoNumero != 0) {
-            segundoNumero += "2"
-        } else {
-            segundoNumero = "2"
-        }
-        
-    
-})
